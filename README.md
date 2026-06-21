@@ -9,7 +9,7 @@
 ---
 
 ### 🚀 About Me
-Recently graduated with a **Master's degree in Actuarial Science (2026)**, backed by 2 years of operational experience within the Financial Department of **Société Générale Assurances**. I leverage advanced Data Science to solve complex reserving, financial projection, and risk management challenges.
+Recently graduated with a **Master's degree in Actuarial Science (2026)**. I leverage advanced Data Science to solve complex reserving, financial projection, and risk management challenges.
 
 My profile lies at the exact intersection of **Actuarial Mathematics** (Solvency II, IFRS 17, MCEV, GPD) and **Advanced Technology** (Machine Learning, Spatial Analytics, IT automation).  
 
@@ -27,7 +27,7 @@ My profile lies at the exact intersection of **Actuarial Mathematics** (Solvency
   <!-- Data Science -->
   <img src="https://img.shields.io/badge/-XGBoost-1E8C38?style=flat-square&logo=xgboost&logoColor=white" height="28" />
   <img src="https://img.shields.io/badge/-Scikit--Learn-F7931E?style=flat-square&logo=scikit-learn&logoColor=white" height="28" />
-  <img src="https://img.shields.io/badge/-GeoPandas-3E6B65?style=flat-square&logo=qgis&logoColor=white" height="28" />
+  <!-- <img src="https://img.shields.io/badge/-GeoPandas-3E6B65?style=flat-square&logo=qgis&logoColor=white" height="28" /> -->
   <!-- Tooling -->
   <img src="https://img.shields.io/badge/-VBA%20Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" height="28" />
   <img src="https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white" height="28" />
