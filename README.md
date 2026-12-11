@@ -1,5 +1,5 @@
 <h1 align="center">Garcia YEMBE</h1>
-<h3 align="center">MSc Actuarial Science & Data Science (AIMAF, Université de Rouen Normandie, 2026)<br>Life & health protection assumptions · P&C pricing · Reserving · Data science</h3>
+<h3 align="center">MSc Actuarial Science & Data Science (AIMAF, Université de Rouen Normandie)<br>Life & health protection assumptions · P&C pricing · Reserving · Data science</h3>
 
 <p align="center">
   <a href="https://www.garciayembe.com/"><img src="https://img.shields.io/badge/Portfolio-garciayembe.com-0F766E?style=for-the-badge" alt="Portfolio" /></a>
@@ -10,7 +10,7 @@
 
 ### About
 
-I recently completed a Master's degree in actuarial science and data science, including a 16-month work-study placement at Société Générale Assurances in protection and creditor insurance. My work there focused on biometric assumptions and led to an experience mortality table adopted for ALM projections. Alongside, I built non-life pricing, reserving and data science projects.
+I completed a Master's degree in actuarial science and data science, including a work-study placement at Société Générale Assurances in protection and creditor insurance. My work there focused on biometric assumptions and led to an experience mortality table adopted for ALM projections. Alongside, I built non-life pricing, reserving and data science projects.
 
 Three principles run through my work: every figure has a source, every modelling choice is a written decision, every result is checked by automated tests, and the limits are stated.
 
@@ -22,9 +22,8 @@ Three principles run through my work: every figure has a source, every modelling
 
 **Société Générale Assurances** · ALM Protection & P&C team · Puteaux, France
 *Work-study, 09/2025 – 09/2026 · Internship, 05/2025 – 08/2025*
-- Built and validated an experience mortality table for creditor insurance, **adopted as the biometric assumption for ALM projections** (Solvency II and IFRS 17 environment), end to end: data extraction, exposure and claims bases, crude rates (Hoem estimator), graduation (Whittaker-Henderson, Makeham) and extension to extreme ages with a Brass relational model on the TH/TF 00-02 tables.
-- Validation with chi-square and sign tests, documented for the team: over the calibration period, **observed deaths 0.61 % above expected**.
-- Data extraction in SAS, then migration of the processing to Python; reconciliation of claim amounts between accounting and management databases: **0.13 % gap**.
+- Built and validated an experience mortality table for creditor insurance, **adopted as the biometric assumption for ALM projections** (Solvency II and IFRS 17 environment), end to end: data extraction, exposure and claims bases, crude rates, graduation and validation of the final table, documented for the team.
+- Data extraction in SAS, then migration of the processing to Python; reconciliation of claim amounts between accounting and management databases.
 - Internship: study of biometric (mortality, incapacity/disability) and lapse assumptions; modular SAS macros for lapse calculations in creditor insurance, preparing the migration to Python.
 
 ---
@@ -35,7 +34,7 @@ All three projects use **synthetic, simulated or fictitious data**; none relies 
 
 **🚗 Telematics pricing and motor reserving (R)** · 2026 · individual project
 - Frequency and severity modelling: GLM compared with random forest and calibrated XGBoost, explained with SHAP.
-- Out-of-sample gain from telematics: Tweedie deviance −16.61 %, AUC 0.68 → 0.80; gender removed with no loss of performance.
+- Out-of-sample gain from telematics: Tweedie deviance −16.61 %, AUC 0.68 → 0.80.
 - Reserving: Chain-Ladder and Cape Cod, uncertainty via Mack and ODP bootstrap (TVaR).
 
 **📊 Motor portfolio profitability diagnosis (SAS)** · 2026 · individual project
