@@ -56,7 +56,6 @@ All three projects use **synthetic, simulated or fictitious data**; none relies 
   <img src="https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white" height="28" alt="Python" />
   <img src="https://img.shields.io/badge/-R-276DC3?style=flat-square&logo=r&logoColor=white" height="28" alt="R" />
   <img src="https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white" height="28" alt="SQL" />
-  <img src="https://img.shields.io/badge/-XGBoost-1E8C38?style=flat-square" height="28" alt="XGBoost" />
   <img src="https://img.shields.io/badge/-Excel-217346?style=flat-square&logo=microsoft-excel&logoColor=white" height="28" alt="Excel" />
   <img src="https://img.shields.io/badge/-LaTeX-008080?style=flat-square&logo=latex&logoColor=white" height="28" alt="LaTeX" />
 </p>
