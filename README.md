@@ -12,9 +12,9 @@
 
 ### In short
 
-- **Biometric assumptions in practice**: during a work-study placement at Société Générale Assurances (protection and creditor insurance), I built an experience mortality table that was **adopted for ALM projections**, and moved the team's processing from SAS to Python.
-- **Pricing and reserving, end to end**: GLMs and machine learning for pricing, Chain-Ladder, Mack and bootstrap for reserving, on projects I can show in full.
-- **How I work**: every figure is sourced, every modelling choice is written down, results are checked by automated tests, and limits are stated.
+- **Life & health protection**: work-study placement at Société Générale Assurances on technical assumptions (mortality, incapacity, disability), leading to an experience mortality table adopted for ALM projections, and migration of the team's SAS processes to Python.
+- **Pricing and reserving**: GLMs and machine learning for pricing; Chain-Ladder, Mack and bootstrap for reserving, applied end to end in personal and group projects.
+- **Working method**: every figure is sourced, every modelling choice is documented, results are checked by automated tests, and limits are stated.
 
 ---
 
